@@ -304,6 +304,16 @@ ul {
   gap: 12px;
 }
 
+/* Estilo para a imagem da logo completa oficial em PNG (contém o símbolo e o texto) */
+.logo-full-img {
+  height: 48px; /* Altura ajustada para visualização ideal no cabeçalho e rodapé */
+  width: auto; /* Mantém a proporção de aspecto da imagem automaticamente */
+  max-width: 260px; /* Define um limite máximo de largura */
+  object-fit: contain; /* Evita que a imagem seja distorcida */
+  display: block; /* Define exibição em bloco dentro do container */
+}
+
+
 .logo-symbol {
   width: 36px;
   height: 36px;
@@ -1520,4 +1530,11 @@ ul {
   .cta-banner-title { font-size: 1.7rem; }
   .whatsapp-balloon { width: 260px; }
   .map-iframe-container { height: 300px; }
+  
+  /* Ajuste de tamanho da logo completa em telas pequenas para evitar estouro */
+  .logo-full-img {
+    height: 40px; /* Reduz a altura da logo no mobile */
+    max-width: 200px; /* Reduz a largura máxima no mobile */
+  }
+
 }
