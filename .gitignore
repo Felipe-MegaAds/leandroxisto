@@ -1,0 +1,11 @@
+# Arquivos do sistema operacional Windows e macOS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Configurações de editores de código (VS Code, WebStorm, etc.)
+.vscode/
+.idea/
+
+# Arquivos de log e temporários
+*.log
