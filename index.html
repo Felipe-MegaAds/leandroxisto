@@ -10,6 +10,16 @@
   <meta name="description" content="Advocacia Especializada em Direito Trabalhista em Vila Velha - ES. Defesa dos seus direitos: Rescisão Indireta, Horas Extras, Acidente de Trabalho e Carteira Assinada. OAB/ES 33.898.">
   <meta name="keywords" content="Advogado trabalhista Vila Velha, Direito do trabalho ES, Rescisão indireta, Horas extras, Leandro Xisto advocacia">
 
+  <!-- Ícones do Site (Favicon com o símbolo oficial 'X' laranja da marca) -->
+  <!-- Ícone padrão para navegadores de desktop em formato ICO -->
+  <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+  <!-- Ícone em alta resolução em PNG 32x32 para abas de navegadores modernos -->
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png">
+  <!-- Ícone principal em alta definição 512x512 para dispositivos e atalhos de tela -->
+  <link rel="icon" type="image/png" sizes="512x512" href="assets/favicon.png">
+  <!-- Ícone oficial para dispositivos iOS da Apple (iPhone/iPad) -->
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+
   <!-- Folha de Estilos Externa (CSS separado) -->
   <link rel="stylesheet" href="css/style.css">
 </head>
@@ -36,8 +46,8 @@
       
       <!-- LOGO COMPLETA LEANDRO XISTO NO CABEÇALHO -->
       <a href="#" class="logo-container" title="Leandro Xisto Advocacia Trabalhista">
-        <!-- Imagem da logo oficial completa (símbolo + nome) em PNG -->
-        <img src="assets/logo laranja.png" alt="Leandro Xisto Advocacia Trabalhista" class="logo-full-img">
+        <!-- Imagem da logo oficial completa (símbolo + nome) em PNG com decodificação assíncrona para não travar o carregamento do topo -->
+        <img src="assets/logo laranja.png" alt="Leandro Xisto Advocacia Trabalhista" class="logo-full-img" width="260" height="68" decoding="async">
       </a>
 
 
@@ -260,10 +270,10 @@
       <!-- COLUNA COM A FOTO OFICIAL DO ADVOGADO (APENAS A IMAGEM) -->
       <div class="about-visual">
         <div class="about-card-frame">
-          <!-- Wrapper com apenas a foto oficial SOBRE.png -->
+          <!-- Wrapper com a foto oficial SOBRE.jpg otimizada para navegação ultrarrápida -->
           <div class="about-image-wrapper">
-            <!-- Foto oficial do Dr. Leandro Xisto na seção Sobre -->
-            <img src="assets/SOBRE.png" alt="Dr. Leandro Xisto - Advocacia Trabalhista" class="about-lawyer-photo">
+            <!-- Foto oficial do Dr. Leandro Xisto em formato JPG otimizado com carregamento preguiçoso (loading=lazy) e assíncrono (decoding=async) -->
+            <img src="assets/SOBRE.jpg" alt="Dr. Leandro Xisto - Advocacia Trabalhista" class="about-lawyer-photo" width="800" height="1200" loading="lazy" decoding="async">
             <!-- Badge OAB sobreposta na imagem -->
             <div class="about-badge-oab">
               <span>OAB/ES 33.898</span>
@@ -439,12 +449,16 @@
           </a>
         </div>
 
-        <!-- CONTAINER IFRAME DO GOOGLE MAPS -->
+        <!-- CONTAINER IFRAME DO GOOGLE MAPS OTIMIZADO PARA ALTA PERFORMANCE -->
         <div class="map-iframe-container">
+          <!-- Iframe do Google Maps configurado com carregamento preguiçoso e dimensões explícitas para evitar sobrecarga de GPU e layout shifts -->
           <iframe 
             src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3740.916174621516!2d-40.2974864!3d-20.3450284!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8b83981881881b%3A0x1000000000000000!2sRod.%20do%20Sol%2C%202070%20-%20Praia%20de%20Itaparica%2C%20Vila%20Velha%20-%20ES%2C%2029102-020!5e0!3m2!1spt-BR!2sbr!4v1700000000000!5m2!1spt-BR!2sbr" 
+            width="600"
+            height="400"
             allowfullscreen="" 
             loading="lazy" 
+            decoding="async"
             referrerpolicy="no-referrer-when-downgrade"
             title="Localização do Escritório Dr. Leandro Xisto no Google Maps">
           </iframe>
@@ -563,8 +577,8 @@
         <div class="footer-col-brand">
           <!-- LOGO COMPLETA LEANDRO XISTO NO RODAPÉ -->
           <a href="#" class="logo-container">
-            <!-- Imagem da logo oficial completa (símbolo + nome) em PNG -->
-            <img src="assets/logo laranja.png" alt="Leandro Xisto Advocacia Trabalhista" class="logo-full-img">
+            <!-- Imagem da logo oficial completa em PNG com carregamento preguiçoso para economizar largura de banda -->
+            <img src="assets/logo laranja.png" alt="Leandro Xisto Advocacia Trabalhista" class="logo-full-img" width="260" height="68" loading="lazy" decoding="async">
           </a>
 
           <p class="footer-description">
@@ -642,10 +656,11 @@
     <div class="whatsapp-balloon">
       <div class="balloon-header">
         <div class="balloon-profile">
-          <!-- Avatar do widget WhatsApp com foto do Dr. Leandro -->
+          <!-- Avatar do widget WhatsApp com a foto oficial em versão leve SOBRE.jpg -->
           <div class="balloon-avatar">
             <div class="balloon-avatar-inner">
-              <img src="assets/SOBRE.png" alt="Dr. Leandro Xisto" class="balloon-avatar-img">
+              <!-- Foto do Dr. Leandro com otimização de imagem para rápida exibição no balão -->
+              <img src="assets/SOBRE.jpg" alt="Dr. Leandro Xisto" class="balloon-avatar-img" width="72" height="72" loading="lazy" decoding="async">
             </div>
           </div>
           <div class="balloon-info">

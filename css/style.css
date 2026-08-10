@@ -113,9 +113,19 @@ ul {
 .bg-orb {
   position: absolute;
   border-radius: 50%;
-  filter: blur(130px);
+  filter: blur(60px); /* Reduzido de 130px para poupar o processamento gráfico (GPU) e evitar travamentos no celular */
   opacity: 0.12;
+  will-change: transform; /* Promove o elemento para aceleração por hardware na GPU */
+  transform: translate3d(0, 0, 0); /* Força camada separada na GPU para navegação fluida */
   animation: floatOrb 24s infinite ease-in-out alternate;
+}
+
+/* Desativa a animação pesada das esferas de fundo em celulares para economizar bateria e garantir rolagem a 60 FPS */
+@media (max-width: 768px) {
+  .bg-orb {
+    animation: none; /* Desativa a animação contínua no mobile */
+    filter: blur(35px); /* Desfoque ultraleve otimizado para dispositivos móveis */
+  }
 }
 
 .bg-orb-1 {
@@ -136,9 +146,9 @@ ul {
 }
 
 @keyframes floatOrb {
-  0% { transform: translate(0, 0) scale(1); }
-  50% { transform: translate(40px, 50px) scale(1.08); }
-  100% { transform: translate(-30px, -35px) scale(0.95); }
+  0% { transform: translate3d(0, 0, 0) scale(1); }
+  50% { transform: translate3d(40px, 50px, 0) scale(1.05); }
+  100% { transform: translate3d(-30px, -35px, 0) scale(0.95); }
 }
 
 /* --------------------------------------------------------------------------
@@ -158,7 +168,8 @@ ul {
   background: rgba(255, 139, 69, 0.08);
   color: var(--cor-laranja-energia);
   border: 1px solid rgba(255, 139, 69, 0.25);
-  backdrop-filter: blur(10px);
+  backdrop-filter: blur(6px); /* Valor de desfoque reduzido para melhor performance */
+  -webkit-backdrop-filter: blur(6px);
 }
 
 .badge-claro {
@@ -285,11 +296,12 @@ ul {
 
 .header-site.scrolled {
   padding: 12px 0;
-  background: rgba(40, 25, 22, 0.92);
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
+  background: rgba(40, 25, 22, 0.95); /* Aumentada a opacidade para reduzir a necessidade de processamento de vidro fosco */
+  backdrop-filter: blur(10px); /* Otimizado de 20px para 10px garantindo rolagem 100% fluida */
+  -webkit-backdrop-filter: blur(10px);
   border-bottom: 1px solid var(--cor-borda-minimalista);
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+  will-change: transform; /* Promove o cabeçalho para camada acelerada da GPU */
 }
 
 .header-container {
